@@ -1,0 +1,20 @@
+pandas>=2.0
+numpy>=1.24
+scipy>=1.10
+scikit-learn>=1.3
+statsmodels>=0.14
+lightgbm>=4.0
+xgboost>=2.0
+shap>=0.44
+optuna>=3.5
+fredapi>=0.5
+anthropic>=0.40
+feedparser>=6.0
+requests>=2.31
+matplotlib>=3.7
+pyarrow>=14
+jupyter
+nbformat
+pytest
+# Optional deep learning (LSTM). Skipped automatically if absent:
+# torch>=2.1
